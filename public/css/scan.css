@@ -1,0 +1,62 @@
+/*NEWS*/
+
+.news-header2 h2 {
+  margin-top: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #222;
+}
+
+.news-header2 p {
+  margin-top: 10px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 15px;
+  color: #666;
+}
+
+/*PAGENAV*/
+
+.pagination-nav {
+  display: block;           
+  width: 100%;
+  background-color: #f4f4f4;
+  padding: 1rem 0;          
+  text-align: center;
+  box-shadow: none;         
+  z-index: 1;               
+}
+
+.pagination {
+  display: inline-flex;    
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 1rem;               
+}
+
+/*PAGE*/
+
+.page-link {
+  display: block;
+  text-decoration: none;
+  font-size: 1rem;
+  color: #999;             
+  transition: color 0.2s;
+}
+
+.page-link:hover {
+  color: #333;
+}
+
+.page-link.active {
+  color: #000;             
+  font-weight: bold;
+  pointer-events: none;    
+}
+
+.page-link:first-child,
+.page-link:last-child {
+  font-size: 1.2rem;
+}

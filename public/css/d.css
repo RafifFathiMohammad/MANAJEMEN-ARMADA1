@@ -1,0 +1,129 @@
+
+/* MAIN CONTENT */
+.main-content {
+  flex: 1;
+  padding: 2rem;
+  overflow-x: auto;
+}
+
+/* PAGE HEADER */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+.page-header h1 {
+  font-size: 1.5rem;
+  color: #222;
+}
+.search-wrap {
+  position: relative;
+}
+.search-wrap input {
+  padding: .5rem 2.5rem .5rem .75rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.search-wrap button {
+  position: absolute;
+  right: .25rem;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* DATA TABLE */
+.data-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fff;
+  border-collapse: collapse; /* biar border rapat */
+  border: 1px solid #000;    /* kasih border tegas */
+  border-radius: 0;          /* bikin siku-siku */
+  overflow: hidden;
+}
+.data-table thead {
+  background: #e9f1ff;
+}
+.data-table th, .data-table td {
+  padding: .75rem 1rem;
+  text-align: left;
+  white-space: nowrap;
+  border: 1px solid #000000; /* garis pada setiap cell */
+}
+.data-table th { font-size: .95rem; color: #2c3e50 }
+.data-table tbody tr + tr {
+  border-top: 1px solid #eee;
+}
+
+/* ACTION BUTTONS */
+.actions button {
+  font-size: .8rem;
+  padding: .4rem .6rem;
+  margin-right: .3rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.btn-create   { 
+  display: inline-block;
+  text-decoration: none;
+  width: auto;
+  padding: 0.75rem;
+  background: #38f868;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(65, 246, 59, 0.3);
+  transition: background 0.2s;
+}
+.btn-view   { 
+  display: inline-block;
+  text-decoration: none;
+  width: auto;
+  padding: 0.75rem;
+  background: #38bdf8;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(59, 153, 246, 0.3);
+  transition: background 0.2s;
+}
+.btn-edit   { 
+  display: inline-block;
+  text-decoration: none;
+  width: auto;
+  padding: 0.2rem;
+  background: #f6f33b;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(246, 215, 59, 0.3);
+  transition: background 0.2s;
+}
+.btn-delete { 
+  display: inline-block;
+  text-decoration: none;
+  width: auto;
+  padding: 0.2rem;
+  background: #f87171;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(246, 59, 59, 0.3);
+  transition: background 0.2s;
+}
+.actions button:last-child { margin-right: 0 }

@@ -1,0 +1,57 @@
+/*HERO2*/
+
+.hero-content2 {
+  max-width: 800px;
+  margin: auto;
+  text-align: left;
+}
+
+.hero-content2 h1 {
+  font-size: 48px;
+  font-weight: bold;
+  line-height: 1.2;
+  color: #111;
+}
+
+.hero-content2 h2 {
+  margin-top: 10px;
+  color: #666;
+  font-size: 20px;
+  max-width: 700px;
+}
+
+.hero-content2 p {
+  margin-top: 30px;
+  color: #666;
+  font-size: 16px;
+  max-width: 700px;
+}
+
+/*COOL BACKGROUND*/
+
+.image-stack {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  margin-top: 60px;  
+}
+
+.image-stack .fg {
+  display: block;
+  width: 80%;            
+  max-width: 900px;      
+  height: auto;
+  margin: 0 auto;        
+  position: relative;    
+  z-index: 1;            
+}
+
+.image-stack .bg {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;          
+  object-fit: cover;     
+  opacity: 0.4;          
+  z-index: 0;            
+}

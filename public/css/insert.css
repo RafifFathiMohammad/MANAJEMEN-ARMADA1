@@ -1,0 +1,127 @@
+/* Container Form */
+.insert-form {
+  max-width: 500px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+}
+
+/* Judul Form */
+.insert-form h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.75rem;
+  text-align: center;
+  color: #333;
+}
+
+/* Setiap Field */
+.insert-form .form-group {
+  margin-bottom: 1.25rem;
+}
+
+/* Label */
+.insert-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #555;
+}
+
+/* Input dan Textarea */
+.insert-form input[type="text"],
+.insert-form input[type="email"],
+.insert-form input[type="number"],
+.insert-form textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+.insert-form input:focus,
+.insert-form textarea:focus {
+  outline: none;
+  border-color: #007BFF;
+}
+
+/* Tombol Submit */
+.insert-form button[type="submit"] {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #007BFF;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.insert-form button[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+.insert-form button[type="submit"]:active {
+  transform: scale(0.98);
+}
+
+/* Pesan Validasi/Error */
+.insert-form .error {
+  margin-top: 0.5rem;
+  color: #d9534f;
+  font-size: 0.875rem;
+}
+
+/* Responsif untuk layar kecil */
+@media (max-width: 480px) {
+  .insert-form {
+    padding: 1.5rem;
+  }
+  .insert-form h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* FORM GROUP */
+.form-group {
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+/* LABEL */
+.form-group label {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+/* SELECT BOX */
+.form-group select {
+    padding: 0.5rem 1rem;
+    font-size: 0.95rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+    appearance: none; /* Remove default arrow styling */
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Hover & Focus Effects */
+.form-group select:hover {
+    border-color: #888;
+}
+
+.form-group select:focus {
+    border-color: #4e73df;
+    box-shadow: 0 0 5px rgba(78, 115, 223, 0.4);
+}
+
