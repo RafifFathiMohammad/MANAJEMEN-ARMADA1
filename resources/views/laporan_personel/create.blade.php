@@ -9,11 +9,31 @@
     <h2>Tambah Data Laporan Personel</h2>
 
     <div class="form-group">
-      <label for="id_s">Pilih plat</label>
-      <select name="id_s"  value="{{ old('id_s') }}" required>
-        <option value="">//Pilih Armada\\</option>
-        @foreach ($Antrian as $antrian)
-        <option value="{{ $antrian->id }}">{{ $antrian->kendaraan->plat_nomor }}</option>
+      <label for="id_p">Pilih Nama</label>
+      <select name="id_p"  value="{{ old('id_p') }}" required>
+        <option value="">//Pilih Nama\\</option>
+        @foreach ($Personel as $personel)
+        <option value="{{ $personel->id }}">{{ $personel->nama }}</option>
+        @endforeach
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="id_k">Pilih Plat Nomor</label>
+      <select name="id_k"  value="{{ old('id_k') }}" required>
+        <option value="">//Pilih Plat Nomor\\</option>
+        @foreach ($Kendaraan as $kendaraan)
+        <option value="{{ $kendaraan->id }}">{{ $kendaraan->plat_nomor }}</option>
+        @endforeach
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="id_j">Pilih Jenis Kendaraan</label>
+      <select name="id_j"  value="{{ old('id_j') }}" required>
+        <option value="">//Pilih Jenis Kendaraan\\</option>
+        @foreach ($Jenis as $jenis)
+        <option value="{{ $jenis->id }}">{{ $jenis->jenis_kendaraan }}</option>
         @endforeach
       </select>
     </div>

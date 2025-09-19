@@ -17,7 +17,7 @@
       <div class="news-content">
         <p>Absen Datang</p>
       
-      <a href="{{ route('laporan_kendaraan.create') }}">
+      <a href="absen_qr">
         <button class="btn-create">Scan</button>
       </a>
       </div>

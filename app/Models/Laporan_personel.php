@@ -17,15 +17,27 @@ class Laporan_Personel extends Model
 
     // 4) The columns you’ll fill/read
     protected $fillable = [
-        'id_s',
+        'id_p',
+        'id_k',
+        'id_j',
         'total_unit_diangkut',
         'jumlah_defect',
         // etc.
     ];
 
-        public function Antrian()
+        public function Personel()
     {
         // Model name, foreign key on this table, owner key on the other
-        return $this->belongsTo(Antrian::class, 'id_s', 'id');
+        return $this->belongsTo(Personel::class, 'id_p', 'id');
+    }
+        public function Kendaraan()
+    {
+        // Model name, foreign key on this table, owner key on the other
+        return $this->belongsTo(Kendaraan::class, 'id_k', 'id');
+    }
+        public function Jenis()
+    {
+        // Model name, foreign key on this table, owner key on the other
+        return $this->belongsTo(Jenis::class, 'id_j', 'id');
     }
 }

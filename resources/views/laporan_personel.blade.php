@@ -35,10 +35,10 @@
         @forelse($laporan_personel as $personel)
         <tr>
           <td>{{ $loop->iteration }}</td>
-          <td>{{ $personel->antrian->personel->nama ?? '–' }}</td>
-          <td>{{ $personel->antrian->kendaraan->plat_nomor ?? '–' }}</td>
-          <td>{{ $personel->antrian->jenis->jenis_kendaraan ?? '–' }}</td>
-          <td>{{ $personel->antrian->kendaraan->perusahaan->perusahaan ?? '–' }}</td>
+          <td>{{ $personel->personel->nama ?? '–' }}</td>
+          <td>{{ $personel->kendaraan->plat_nomor ?? '–' }}</td>
+          <td>{{ $personel->jenis->jenis_kendaraan ?? '–' }}</td>
+          <td>{{ $personel->kendaraan->perusahaan->perusahaan ?? '–' }}</td>
           <td>{{ $personel->total_unit_diangkut }}</td>
           <td>{{ $personel->jumlah_defect }}</td>
           <td>

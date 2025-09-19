@@ -19,7 +19,7 @@ use App\Http\Controllers\Laporan_kendaraanController;
 use App\Http\Controllers\Laporan_lokasiController;
 use App\Http\Controllers\Laporan_bahan_bakarController;
 use App\Http\Controllers\Laporan_serviceController;
-
+use App\Http\Controllers\QrController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -406,6 +406,18 @@ Route::delete('/laporan_service/{id}', [Laporan_serviceController::class, 'destr
     
 Route::get('/laporan_service/{id}/delete', [Laporan_serviceController::class, 'deleteView'])
     ->name('laporan_service.delete.view');
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+//Route::get('/absen_qr', [QrController::class, 'youtube'])->name('qr.youtube');
+
+// Page shown after the QR is scanned
+Route::view('/scan', 'scan')->name('scan');
+
+// QR image itself – now encoding the /after-scan URL
+Route::get('/absen_qr', [QrController::class, 'absen'])->name('qr.absen');
+
+
+
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 Route::get('/dealer', [DealerController::class, 'index'])

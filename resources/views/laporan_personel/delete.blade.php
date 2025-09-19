@@ -13,10 +13,10 @@
 
   <h2>Yakin ingin menghapus data ini?</h2>
 
-    <p><strong>Nama Driver:</strong>                    {{ $laporan_personel->antrian->personel->nama ?? '–' }}</p>
-    <p><strong>Plat:</strong>                           {{ $laporan_personel->antrian->kendaraan->plat_nomor ?? '–' }}</p>
-    <p><strong>Jenis Kendaraan:</strong>                {{ $laporan_personel->antrian->jenis->jenis_kendaraan ?? '–' }}</p>
-    <p><strong>Nama Ekspedisi:</strong>                 {{ $laporan_personel->antrian->kendaraan->perusahaan->perusahaan ?? '–' }}</p>  
+    <p><strong>Nama Driver:</strong>                    {{ $laporan_personel->personel->nama ?? '–' }}</p>
+    <p><strong>Plat:</strong>                           {{ $laporan_personel->kendaraan->plat_nomor ?? '–' }}</p>
+    <p><strong>Jenis Kendaraan:</strong>                {{ $laporan_personel->jenis->jenis_kendaraan ?? '–' }}</p>
+    <p><strong>Nama Ekspedisi:</strong>                 {{ $laporan_personel->kendaraan->perusahaan->perusahaan ?? '–' }}</p>  
     <p><strong>Total Unit Di Angkut:</strong>           {{ $laporan_personel->total_unit_diangkut }}</p>  
     <p><strong>Jumlah Defect:</strong>                  {{ $laporan_personel->jumlah_defect }}</p>  
 

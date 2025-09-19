@@ -123,11 +123,10 @@
   flex-shrink: 0;  
   background-color: #eef0f2;
   display: flex;
-  height: 100vh;       /* force full height */
-  position: fixed;     /* stay fixed on the left */
+  height: 1000vh;       /* force full height */
+  position: relative;     /* stay fixed on the left */
   flex-direction: column;
   padding-top: 1rem;
-  position: relative;
   overflow-y: auto;
 }
 
